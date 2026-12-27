@@ -86,7 +86,9 @@ fun TaskScreenContent(
                     onClick = {
                         // TODO Q2-1: Trim and validate taskTitle.
                         // If it is not blank, call onAddTask(...) and clear the field.
+
                         val title = taskTitle.trim()
+
                         if (title.isNotBlank()) {
                             onAddTask(title)
                             taskTitle = ""
@@ -107,7 +109,7 @@ fun TaskScreenContent(
 
                 uiState.tasks.isEmpty() -> {
                     // TODO Q5-2: Display a helpful message that there are no tasks.
-                    Text("There are no tasks.")
+                    Text("theere are no tasks")
                 }
 
                 else -> {

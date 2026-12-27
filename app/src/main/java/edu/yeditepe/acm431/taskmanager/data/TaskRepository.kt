@@ -41,6 +41,17 @@ class TaskRepository {
         // TODO Q3-1: Create a Task with a unique id and append it to _tasks.value.
         // Suggested description: "No description provided."
         // Do not replace the entire existing list.
+
+        val id = (_tasks.value.maxOfOrNull { Task -> Task.id } ?: 0) + 1
+
+        val task = Task(id, title, "no descr,ption")
+
+
+
+        _tasks.value = _tasks.value + task
+
+
+
     }
 
     /**
